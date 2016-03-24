@@ -14,5 +14,7 @@ Khóa Anh Văn Hè bao gồm:
 **Tham khảo thêm:** [http://newsky.edu.vn/hoc-anh-van-tin-hoc-ky-he-2016/](http://newsky.edu.vn/hoc-anh-van-tin-hoc-ky-he-2016/)
 
 **Đặc biệt:** các bé được học với Giáo viên bản xứ có kinh nghiệm giảng dạy tiếng Anh trẻ em và đội ngũ thầy/cô nhiệt tình.
-**Liên hệ:** 090 999 0130 - (08) 3601 6727 để được thầy/cô tư vấn miễn phí [Anh Văn - Tin Học Hè 2016](http://newsky.edu.vn/hoc-anh-van-tin-hoc-ky-he-2016/)
+
+**Liên hệ:** 090 999 0130 - (08) 3601 6727 để được thầy/cô tư vấn miễn phí **[Anh Văn - Tin Học Hè 2016](http://newsky.edu.vn/hoc-anh-van-tin-hoc-ky-he-2016/)**.
+
 **Địa chỉ:** 292 Âu Cơ, P.10, Q. Tân Bình, Tp.HCM (Nằm trong Nhà Thiếu Nhi Quận Tân Bình, Tp.HCM. Ngay ngã tư Âu Cơ - Lạc Long Quân)
