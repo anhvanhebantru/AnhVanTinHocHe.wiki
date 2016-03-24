@@ -1,3 +1,4 @@
+**Anh Văn   Tin Học Hè 2016**
 Vậy là sau những ngày tháng học tập trong mái trường thân yêu, các bé cũng có dịp hè để vui chơi cùng bạn bè hay Bố Mẹ. Các bé có thể cùng Gia Đình tận hưởng những chuyến du lịch thú vị và cho Bé mở mang tầm mắt...
 
 Song song với việc vui chơi, các ông Bố bà Mẹ hầu như đều mong muốn tìm cho Bé 1 môi trường tốt để _vừa chơi - vừa học bổ ích_.
